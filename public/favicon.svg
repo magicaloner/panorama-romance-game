@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="转身之间图标">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3a211c"/>
+      <stop offset="55%" stop-color="#171211"/>
+      <stop offset="100%" stop-color="#070606"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="96" x2="416" y1="112" y2="400">
+      <stop offset="0%" stop-color="#ffe2a4"/>
+      <stop offset="45%" stop-color="#d9a75f"/>
+      <stop offset="100%" stop-color="#ff735c"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="166" fill="none" stroke="#f7d9a5" stroke-width="10" opacity=".18"/>
+  <path
+    d="M103 255c0-77 66-139 153-139 48 0 91 19 119 49"
+    fill="none"
+    stroke="url(#gold)"
+    stroke-linecap="round"
+    stroke-width="34"
+    filter="url(#glow)"
+  />
+  <path
+    d="M409 257c0 77-66 139-153 139-48 0-91-19-119-49"
+    fill="none"
+    stroke="url(#gold)"
+    stroke-linecap="round"
+    stroke-width="34"
+    filter="url(#glow)"
+  />
+  <path d="M391 124l18 93-89-31z" fill="#ff735c"/>
+  <path d="M121 388l-18-93 89 31z" fill="#ffe2a4"/>
+  <path
+    d="M256 327c-8-8-74-47-74-95 0-31 22-54 51-54 16 0 30 8 39 22 9-14 23-22 39-22 29 0 51 23 51 54 0 48-66 87-74 95-9 8-23 8-32 0z"
+    fill="#fff1d4"
+  />
+  <circle cx="256" cy="254" r="118" fill="none" stroke="#fff1d4" stroke-width="7" opacity=".55"/>
+</svg>
